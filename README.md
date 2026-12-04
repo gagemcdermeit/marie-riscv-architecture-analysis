@@ -37,4 +37,4 @@ This project breaks down how low-level instructions move across hardware compone
 1. L. Null and J. Lobur, *The Essentials of Computer Organization and Architecture* (5th ed.), Jones & Bartlett Learning.
 2. E. Bosworth, *"MARIE CPU and Main Memory Architecture"*, Diagram 1.
 3. Pennsylvania State University, *A Guide to the MARIE Machine Simulator Environment (CMPSC 312)*.
-4. A. Waterman, *"Design of the RISC-V Instruction Set Architecture"*, Ph.D. dissertation, UC Berkeley, 2016.[Uploading CIS 386 – COMPUTER ORGANIZATION (research paper).pdf…]()
+4. A. Waterman, *"Design of the RISC-V Instruction Set Architecture"*, Ph.D. dissertation, UC Berkeley, 2016.
